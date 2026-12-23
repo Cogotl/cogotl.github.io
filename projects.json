@@ -38,6 +38,13 @@
     "Applications":{
         "display_name":"Apps",
         "projects":[
+            {
+                "name":"OpenKagami",
+                "repo_link":"https://github.com/Cogotl/openkagami",
+                "readme_link":"https://raw.githubusercontent.com/Cogotl/openkagami/refs/heads/main/README.md",
+                "description":"Open-source motion capture engine",
+                "parseType":"ext"
+            }
         ]
     },
     "Programs":{

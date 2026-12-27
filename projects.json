@@ -42,9 +42,15 @@
                 "name":"OpenKagami",
                 "repo_link":"https://github.com/Cogotl/openkagami",
                 "readme_link":"https://raw.githubusercontent.com/Cogotl/openkagami/refs/heads/main/README.md",
-                "description":"Open-source motion capture engine",
-                "parseType":"ext"
+                "description":"Open-source motion capture engine"
+            },
+            {
+                "name":"Kumi-dlp",
+                "repo_link":"https://github.com/Cogotl/kumi-dlp",
+                "readme_link":"https://raw.githubusercontent.com/Cogotl/kumi-dlp/refs/heads/main/README.md",
+                "description":"Simple GUI wrapper for yt-dlp"
             }
+            
         ]
     },
     "Programs":{

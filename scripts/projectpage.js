@@ -41,16 +41,16 @@ if (projectData.project_page){
     document.getElementById("header-bar").appendChild(projectPageButton)
 }
 //buttons with special functionality
-if (Object.keys(projectData).includes("parseType")){
+if (Object.keys(projectData).includes("buttons")){
     //For turbowarp extensions only
-    if (projectData.parseType=="ext"&&projectData.js_src_link){
+    if (projectData.buttons.includes("ext")&&projectData.metadata&&projectData.metadata.js_src_link){
         //copy extension JS to clipboard
         const extJSbutton=document.createElement('button');
         extJSbutton.className="stylise";
         extJSbutton.textContent="Copy extension JS"
         extJSbutton.onclick = async () => {
             try {
-                const src = await copyJSsrc(projectData.js_src_link);
+                const src = await copyJSsrc(projectData.metadata.js_src_link);
                 await navigator.clipboard.writeText(src);
                 console.log("extension SRC copied");
             } catch (err) {
@@ -58,6 +58,22 @@ if (Object.keys(projectData).includes("parseType")){
             }
         };
         document.getElementById("header-bar").appendChild(extJSbutton)
+    }
+    if (projectData.buttons.includes("pylib")&&projectData.metadata&&projectData.metadata.pip_install_src){
+        //copy extension JS to clipboard
+        const pylibbutton=document.createElement('button');
+        pylibbutton.className="stylise";
+        pylibbutton.textContent="Copy installation script"
+        pylibbutton.onclick = async () => {
+            try {
+                const src = projectData.metadata.pip_install_src
+                await navigator.clipboard.writeText(src);
+                console.log("pip installation script copied");
+            } catch (err) {
+                console.error("copy failed:", err);
+            }
+        };
+        document.getElementById("header-bar").appendChild(pylibbutton)
     }
 }
 document.getElementById("text").textContent=projectData.name

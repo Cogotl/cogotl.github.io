@@ -7,31 +7,37 @@
                 "repo_link":"https://github.com/Cogotl/TurboPython",
                 "readme_link":"https://raw.githubusercontent.com/Cogotl/TurboPython/refs/heads/main/README.md",
                 "description":"Run Python scripts in TurboWarp using Pyodide. Outdated",
-                "js_src_link":"https://raw.githubusercontent.com/Cogotl/TurboPython/refs/heads/main/TurboPython_V1.js",
-                "parseType":"ext"
+                "metadata":{
+                    "js_src_link":"https://raw.githubusercontent.com/Cogotl/TurboPython/refs/heads/main/TurboPython_V1.js"
+                },
+                "buttons":["ext"]
             },
             {
                 "name":"AI inference API",
                 "repo_link":"https://github.com/Cogotl/AI-inference-API",
                 "readme_link":"https://raw.githubusercontent.com/Cogotl/AI-inference-API/refs/heads/main/README.md",
                 "description":"Connect to serverless AI inference providers for text generation chatbots",
-                "js_src_link":"https://raw.githubusercontent.com/Cogotl/AI-inference-API/refs/heads/main/extension.js",
-                "parseType":"ext"
+                "metadata":{
+                    "js_src_link":"https://raw.githubusercontent.com/Cogotl/AI-inference-API/refs/heads/main/extension.js"
+                },
+                "buttons":["ext"]
             },
             {
                 "name":"Evaluate+",
-                "repo_link":"https://github.com/Cogotl/AI-inference-API",
+                "repo_link":"https://github.com/Cogotl/evaluatePlus",
                 "readme_link":"https://raw.githubusercontent.com/Cogotl/evaluatePlus/refs/heads/main/README.md",
                 "description":"Powerful extension that allows you to create and run JavaScript scripts within TurboWarp",
-                "js_src_link":"https://raw.githubusercontent.com/Cogotl/evaluatePlus/refs/heads/main/extension.js",
-                "parseType":"ext"
+                "metadata":{
+                    "js_src_link":"https://raw.githubusercontent.com/Cogotl/evaluatePlus/refs/heads/main/extension.js"
+                },
+                "buttons":["ext"]
             },
             {
                 "name":"Physics+",
                 "repo_link":"https://github.com/Cogotl/physicsplus",
                 "readme_link":"https://raw.githubusercontent.com/Cogotl/physicsplus/refs/heads/master/README.md",
                 "description":"Powerful physics extension for turbowarp",
-                "parseType":"ext"
+                "buttons":["ext"]
             }  
         ]
     },
@@ -57,12 +63,22 @@
         "display_name":"Programs",
         "projects":[
             {
+                "name":"Venvutils",
+                "repo_link":"https://github.com/Cogotl/venvutils",
+                "readme_link":"https://raw.githubusercontent.com/Cogotl/venvutils/refs/heads/main/README.md",
+                "description":"Python library for managing virtual environments. Creates a venv, installs requirements and restarts your script inside it.",
+                "project_page":"https://pypi.org/project/venvutils/",
+                "buttons":["pylib"],
+                "metadata":{
+                    "pip_install_src":"pip install venvutils"
+                }
+            },
+            {
                 "name":"Moescript",
                 "repo_link":"https://github.com/Cogotl/moescript",
                 "readme_link":"https://raw.githubusercontent.com/Cogotl/moescript/refs/heads/main/README.md",
                 "description":"Esolang themed around being kawaii and cute",
-                "project_page":"https://www.npmjs.com/package/@hyperlotl/moescript",
-                "parseType":"npm"
+                "project_page":"https://www.npmjs.com/package/@hyperlotl/moescript"
             }   
         ]
     },

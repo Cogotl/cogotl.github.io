@@ -1,12 +1,13 @@
+    @import url("https://fonts.googleapis.com/css2?family=Yusei+Magic&display=swap");
     *{
       font-size: 20px;
     }
     body {
       padding: 20px;
       text-align: left;
-      font-family: "exo 2";
-      background-color: white;
-      color: #333;
+      font-family: "Yusei Magic", sans-serif;
+      background-color: #1a1b26;
+      color: #c0caf5;
     }
     .topbar {
       padding-left:15px;
@@ -31,8 +32,9 @@
         flex-direction: column;
     }
     .listItem {
-      background: white;
-      border: 1px solid;
+      background: #24283b;
+      color: #c0caf5;
+      border: 1px solid #414868;
       outline: none;
       cursor: pointer;
       display: inline-flex;
@@ -41,7 +43,7 @@
       
     }
     .listItem:hover {
-      background: #b4b4b4;
+      background: #414868;
     }
     .horizontalList{
       flex-shrink: 0;
@@ -60,33 +62,34 @@
     .stylise{
       width: 250px;
       flex-shrink: 0;
-      font-family: "exo 2";
+      font-family: "Yusei Magic", sans-serif;
       border-radius: 9999px;
       text-align: right;
       padding: 5px 5px;
       border-radius: 9999px;
       border: 5px solid transparent;
       cursor: pointer;
-      color: black;
+      color: #1a1b26;
       align-items: center;
       font-weight: bold;
       background:
-        linear-gradient(#f3b7ef, #f3b7ef) padding-box,
-        linear-gradient(22deg, #5865F2, #FF00FF) border-box;
+        linear-gradient(#bb9af7, #bb9af7) padding-box,
+        linear-gradient(22deg, #7c4dff, #e0aff8) border-box;
       display:flex;
       align-items:center;
       justify-content:center;
     }
     .stylise:hover{
-      box-shadow: 0 0 8px rgba(255, 0, 255, 0.5); 
+      box-shadow: 0 0 8px rgba(187, 154, 247, 0.6); 
     }
     #project_list button{
-      background: #ffffff;
-      border-color: #a1a1a1;
+      background: #24283b;
+      color: #c0caf5;
+      border-color: #414868;
       border-radius: 10px;
       padding: 12px 16px;
       margin-bottom: 10px;
-      box-shadow: 1px 1px 4px rgba(0,0,0,0.05);
+      box-shadow: 1px 1px 4px rgba(0,0,0,0.3);
       width: 100%;
       height: 75px;
       justify-content: flex-start;
@@ -97,7 +100,7 @@
     }
     h1 {
       font-size: 2em;
-      color: #2c3e50;
+      color: #bb9af7;
     }
     #links_container{
       margin: 0px 0px;

@@ -91,6 +91,8 @@ async function getReadmeContainer(readmeURL){
     }
     container.style.margin="0"
     container.style.padding="0"
+    container.style.width="100%";
+    container.style.height="100%"
     return(container)
     } catch (err) {
         console.warn("Error fetching README: ", err);
